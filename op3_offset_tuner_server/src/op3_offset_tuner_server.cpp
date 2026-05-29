@@ -16,6 +16,10 @@
 
 /* Author: Jay Song */
 
+#ifdef __APPLE__
+#include <unistd.h>
+#endif
+
 #include "op3_offset_tuner_server/op3_offset_tuner_server.h"
 
 #define OFFSET_ROSPARAM_KEY "offset"
